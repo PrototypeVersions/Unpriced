@@ -1,73 +1,73 @@
 {
   "status": "live",
-  "asOf": "2026-11-27T22:29:31.831560-05:00",
-  "sessionDate": "2026-11-27",
+  "asOf": "2026-12-03T16:45:17.440851-05:00",
+  "sessionDate": "2026-12-03",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2308
+      "lag1Correlation": 0.2203
     },
     {
       "from": "ORCL",
       "to": "IBM",
-      "lag1Correlation": 0.2189
-    },
-    {
-      "from": "META",
-      "to": "AAPL",
-      "lag1Correlation": 0.204
-    },
-    {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.2002
+      "lag1Correlation": 0.2187
     },
     {
       "from": "MSFT",
       "to": "AMZN",
-      "lag1Correlation": 0.1986
+      "lag1Correlation": 0.2001
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.1987
     },
     {
       "from": "UNH",
       "to": "GOOGL",
-      "lag1Correlation": 0.1983
+      "lag1Correlation": 0.1986
     },
     {
-      "from": "MU",
-      "to": "JNJ",
-      "lag1Correlation": 0.1948
+      "from": "META",
+      "to": "AAPL",
+      "lag1Correlation": 0.1983
     },
     {
       "from": "AMAT",
       "to": "BAC",
-      "lag1Correlation": 0.1927
-    },
-    {
-      "from": "UNH",
-      "to": "WMT",
-      "lag1Correlation": 0.1864
-    },
-    {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.1856
+      "lag1Correlation": 0.1926
     },
     {
       "from": "UNH",
       "to": "NVDA",
-      "lag1Correlation": 0.1855
+      "lag1Correlation": 0.1883
     },
     {
       "from": "QCOM",
       "to": "UNH",
-      "lag1Correlation": 0.1836
+      "lag1Correlation": 0.1868
+    },
+    {
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.1866
+    },
+    {
+      "from": "AMAT",
+      "to": "META",
+      "lag1Correlation": 0.1838
+    },
+    {
+      "from": "PLTR",
+      "to": "CRWD",
+      "lag1Correlation": 0.1819
     },
     {
       "from": "ASML",
       "to": "BAC",
-      "lag1Correlation": 0.1814
+      "lag1Correlation": 0.1813
     }
   ],
   "gaps": [],
