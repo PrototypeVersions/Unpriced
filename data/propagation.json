@@ -1,73 +1,68 @@
 {
   "status": "live",
-  "asOf": "2026-12-03T16:45:17.440851-05:00",
-  "sessionDate": "2026-12-03",
+  "asOf": "2026-12-04T22:01:55.625337-05:00",
+  "sessionDate": "2026-12-04",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2203
+      "lag1Correlation": 0.2199
     },
     {
       "from": "ORCL",
       "to": "IBM",
-      "lag1Correlation": 0.2187
+      "lag1Correlation": 0.2193
     },
     {
       "from": "MSFT",
       "to": "AMZN",
-      "lag1Correlation": 0.2001
-    },
-    {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.1987
-    },
-    {
-      "from": "UNH",
-      "to": "GOOGL",
-      "lag1Correlation": 0.1986
+      "lag1Correlation": 0.2109
     },
     {
       "from": "META",
       "to": "AAPL",
-      "lag1Correlation": 0.1983
+      "lag1Correlation": 0.2
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.2
+    },
+    {
+      "from": "UNH",
+      "to": "GOOGL",
+      "lag1Correlation": 0.1959
     },
     {
       "from": "AMAT",
       "to": "BAC",
-      "lag1Correlation": 0.1926
-    },
-    {
-      "from": "UNH",
-      "to": "NVDA",
-      "lag1Correlation": 0.1883
+      "lag1Correlation": 0.1865
     },
     {
       "from": "QCOM",
       "to": "UNH",
-      "lag1Correlation": 0.1868
+      "lag1Correlation": 0.1863
     },
     {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.1866
+      "from": "MU",
+      "to": "JNJ",
+      "lag1Correlation": 0.184
     },
     {
       "from": "AMAT",
       "to": "META",
-      "lag1Correlation": 0.1838
+      "lag1Correlation": 0.1828
+    },
+    {
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.1821
     },
     {
       "from": "PLTR",
       "to": "CRWD",
-      "lag1Correlation": 0.1819
-    },
-    {
-      "from": "ASML",
-      "to": "BAC",
-      "lag1Correlation": 0.1813
+      "lag1Correlation": 0.1801
     }
   ],
   "gaps": [],
