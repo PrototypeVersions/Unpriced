@@ -1,68 +1,53 @@
 {
   "status": "live",
-  "asOf": "2026-12-04T22:01:55.625337-05:00",
-  "sessionDate": "2026-12-04",
+  "asOf": "2026-12-08T22:54:53.584588-05:00",
+  "sessionDate": "2026-12-08",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2199
+      "lag1Correlation": 0.2149
     },
     {
       "from": "ORCL",
       "to": "IBM",
-      "lag1Correlation": 0.2193
+      "lag1Correlation": 0.2086
     },
     {
       "from": "MSFT",
       "to": "AMZN",
-      "lag1Correlation": 0.2109
-    },
-    {
-      "from": "META",
-      "to": "AAPL",
-      "lag1Correlation": 0.2
+      "lag1Correlation": 0.2053
     },
     {
       "from": "CAT",
       "to": "UNH",
-      "lag1Correlation": 0.2
+      "lag1Correlation": 0.1924
     },
     {
       "from": "UNH",
       "to": "GOOGL",
-      "lag1Correlation": 0.1959
+      "lag1Correlation": 0.1914
     },
     {
-      "from": "AMAT",
-      "to": "BAC",
-      "lag1Correlation": 0.1865
+      "from": "META",
+      "to": "AAPL",
+      "lag1Correlation": 0.1908
     },
     {
       "from": "QCOM",
       "to": "UNH",
-      "lag1Correlation": 0.1863
+      "lag1Correlation": 0.1876
     },
     {
       "from": "MU",
       "to": "JNJ",
-      "lag1Correlation": 0.184
-    },
-    {
-      "from": "AMAT",
-      "to": "META",
-      "lag1Correlation": 0.1828
+      "lag1Correlation": 0.1863
     },
     {
       "from": "CRM",
       "to": "CVX",
-      "lag1Correlation": 0.1821
-    },
-    {
-      "from": "PLTR",
-      "to": "CRWD",
-      "lag1Correlation": 0.1801
+      "lag1Correlation": 0.1807
     }
   ],
   "gaps": [],

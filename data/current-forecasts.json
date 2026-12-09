@@ -1,9 +1,9 @@
 {
   "status": "live",
-  "snapshotId": "2026-12-04-close-v1",
-  "path": "forecasts/2026-12-04-close.json",
-  "publishedAt": "2026-12-04T22:01:54.653424-05:00",
-  "sessionDate": "2026-12-04",
+  "snapshotId": "2026-12-08-close-v1",
+  "path": "forecasts/2026-12-08-close.json",
+  "publishedAt": "2026-12-08T22:54:52.707227-05:00",
+  "sessionDate": "2026-12-08",
   "count": 0,
   "forecasts": []
 }
