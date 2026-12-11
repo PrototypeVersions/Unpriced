@@ -1,8 +1,8 @@
 {
   "status": "live",
-  "asOf": "2026-12-02T07:00:04.434338-05:00",
-  "sessionDate": "2026-12-02",
-  "marketOpen": "2026-12-02T09:30:00-05:00",
+  "asOf": "2026-12-11T01:50:02.017000-05:00",
+  "sessionDate": "2026-12-11",
+  "marketOpen": "2026-12-11T09:30:00-05:00",
   "plannedEntries": [],
   "vetoes": [],
   "note": "Premarket refresh never rewrites the prior close's official probabilities."
