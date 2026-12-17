@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-12-17-close-v1",
+  "status": "published-live",
+  "publishedAt": "2026-12-17T17:25:22.115963-05:00",
+  "sessionDate": "2026-12-17",
+  "informationCutoff": "2026-12-17 official NYSE close",
+  "modelVersion": "v1.0.0",
+  "ensembleWeights": {
+    "broad_logit": 0.34397556,
+    "boosted": 0.29967169,
+    "momentum_logit": 0.35635275
+  },
+  "trainingRanges": [
+    {
+      "horizon": 1,
+      "rows": 30080,
+      "start": "2023-12-18",
+      "end": "2026-12-16"
+    },
+    {
+      "horizon": 5,
+      "rows": 29920,
+      "start": "2023-12-18",
+      "end": "2026-12-10"
+    },
+    {
+      "horizon": 20,
+      "rows": 29320,
+      "start": "2023-12-18",
+      "end": "2026-11-18"
+    }
+  ],
+  "forecastDefinition": "Relative performance versus SPY from publication close to future close.",
+  "forecasts": []
+}

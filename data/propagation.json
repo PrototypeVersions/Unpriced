@@ -1,72 +1,95 @@
 {
   "status": "live",
-  "asOf": "2026-12-16T19:33:18.719407-05:00",
-  "sessionDate": "2026-12-16",
+  "asOf": "2026-12-17T17:25:23.378915-05:00",
+  "sessionDate": "2026-12-17",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2399
-    },
-    {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.2131
-    },
-    {
-      "from": "MSFT",
-      "to": "AMZN",
-      "lag1Correlation": 0.2073
+      "lag1Correlation": 0.2197
     },
     {
       "from": "QCOM",
       "to": "UNH",
-      "lag1Correlation": 0.2073
+      "lag1Correlation": 0.2192
     },
     {
       "from": "CAT",
       "to": "UNH",
-      "lag1Correlation": 0.2061
+      "lag1Correlation": 0.2143
+    },
+    {
+      "from": "MSFT",
+      "to": "AMZN",
+      "lag1Correlation": 0.2078
     },
     {
       "from": "ORCL",
       "to": "IBM",
-      "lag1Correlation": 0.2061
+      "lag1Correlation": 0.2064
     },
     {
-      "from": "UNH",
-      "to": "WMT",
-      "lag1Correlation": 0.1956
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.2052
     },
     {
       "from": "XOM",
       "to": "JPM",
-      "lag1Correlation": 0.193
+      "lag1Correlation": 0.1925
+    },
+    {
+      "from": "ASML",
+      "to": "UNH",
+      "lag1Correlation": 0.1898
     },
     {
       "from": "BAC",
       "to": "COST",
-      "lag1Correlation": 0.1845
+      "lag1Correlation": 0.1848
+    },
+    {
+      "from": "PANW",
+      "to": "XOM",
+      "lag1Correlation": 0.1847
+    },
+    {
+      "from": "GOOGL",
+      "to": "PLTR",
+      "lag1Correlation": 0.183
+    },
+    {
+      "from": "ASML",
+      "to": "BAC",
+      "lag1Correlation": 0.1828
     },
     {
       "from": "JPM",
       "to": "COST",
-      "lag1Correlation": 0.1825
+      "lag1Correlation": 0.1809
     },
     {
-      "from": "UNH",
-      "to": "GOOGL",
-      "lag1Correlation": 0.1803
+      "from": "INTC",
+      "to": "UNH",
+      "lag1Correlation": 0.1807
     }
   ],
   "gaps": [
     {
-      "leader": "QCOM",
-      "lagger": "UNH",
-      "leaderMoveZ": 2.083,
-      "laggerMoveZ": 0.196,
-      "lag1Correlation": 0.2073,
+      "leader": "BAC",
+      "lagger": "COST",
+      "leaderMoveZ": 2.195,
+      "laggerMoveZ": 0.267,
+      "lag1Correlation": 0.1848,
+      "direction": "positive-follow-through"
+    },
+    {
+      "leader": "JPM",
+      "lagger": "COST",
+      "leaderMoveZ": 2.137,
+      "laggerMoveZ": 0.267,
+      "lag1Correlation": 0.1809,
       "direction": "positive-follow-through"
     }
   ],

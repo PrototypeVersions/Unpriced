@@ -1,30 +1,30 @@
 {
   "status": "live",
-  "asOf": "2026-12-16T19:33:17.235357-05:00",
-  "sessionDate": "2026-12-16",
-  "regime": "risk-off",
+  "asOf": "2026-12-17T17:25:22.133140-05:00",
+  "sessionDate": "2026-12-17",
+  "regime": "mixed",
   "metrics": {
-    "spy5dReturn": -0.039462,
-    "spy20dReturn": -0.049547,
+    "spy5dReturn": 0.022232,
+    "spy20dReturn": -0.015147,
     "breadthAbove20dMA": 0.0,
-    "crossSectionDispersion20d": 0.032574,
-    "spyRealizedVol20d": 0.278233,
-    "vix": 23.77,
-    "tenYearYield": 4.895,
-    "tenYear20dChange": -0.208,
+    "crossSectionDispersion20d": 0.03325,
+    "spyRealizedVol20d": 0.305255,
+    "vix": 20.38,
+    "tenYearYield": 4.971,
+    "tenYear20dChange": -0.095,
     "sectorRelative20d": {
-      "QQQ": 0.022132,
-      "SMH": -0.010897,
-      "XLF": -0.01879,
-      "XLE": -0.047833,
-      "XLV": 0.001501,
-      "XLI": 0.021443,
-      "XLU": 0.015922
+      "QQQ": 0.027095,
+      "SMH": 0.034166,
+      "XLF": -0.023315,
+      "XLE": -0.027275,
+      "XLV": -0.003455,
+      "XLI": 0.008952,
+      "XLU": -0.003912
     }
   },
   "interpretation": {
     "breadth": "narrow",
     "dispersion": "moderate",
-    "volatility": "moderate"
+    "volatility": "high"
   }
 }
