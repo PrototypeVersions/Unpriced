@@ -1,55 +1,74 @@
 {
   "status": "live",
-  "asOf": "2026-12-08T22:54:53.584588-05:00",
-  "sessionDate": "2026-12-08",
+  "asOf": "2026-12-16T19:33:18.719407-05:00",
+  "sessionDate": "2026-12-16",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2149
-    },
-    {
-      "from": "ORCL",
-      "to": "IBM",
-      "lag1Correlation": 0.2086
-    },
-    {
-      "from": "MSFT",
-      "to": "AMZN",
-      "lag1Correlation": 0.2053
-    },
-    {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.1924
-    },
-    {
-      "from": "UNH",
-      "to": "GOOGL",
-      "lag1Correlation": 0.1914
-    },
-    {
-      "from": "META",
-      "to": "AAPL",
-      "lag1Correlation": 0.1908
-    },
-    {
-      "from": "QCOM",
-      "to": "UNH",
-      "lag1Correlation": 0.1876
-    },
-    {
-      "from": "MU",
-      "to": "JNJ",
-      "lag1Correlation": 0.1863
+      "lag1Correlation": 0.2399
     },
     {
       "from": "CRM",
       "to": "CVX",
-      "lag1Correlation": 0.1807
+      "lag1Correlation": 0.2131
+    },
+    {
+      "from": "MSFT",
+      "to": "AMZN",
+      "lag1Correlation": 0.2073
+    },
+    {
+      "from": "QCOM",
+      "to": "UNH",
+      "lag1Correlation": 0.2073
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.2061
+    },
+    {
+      "from": "ORCL",
+      "to": "IBM",
+      "lag1Correlation": 0.2061
+    },
+    {
+      "from": "UNH",
+      "to": "WMT",
+      "lag1Correlation": 0.1956
+    },
+    {
+      "from": "XOM",
+      "to": "JPM",
+      "lag1Correlation": 0.193
+    },
+    {
+      "from": "BAC",
+      "to": "COST",
+      "lag1Correlation": 0.1845
+    },
+    {
+      "from": "JPM",
+      "to": "COST",
+      "lag1Correlation": 0.1825
+    },
+    {
+      "from": "UNH",
+      "to": "GOOGL",
+      "lag1Correlation": 0.1803
     }
   ],
-  "gaps": [],
+  "gaps": [
+    {
+      "leader": "QCOM",
+      "lagger": "UNH",
+      "leaderMoveZ": 2.083,
+      "laggerMoveZ": 0.196,
+      "lag1Correlation": 0.2073,
+      "direction": "positive-follow-through"
+    }
+  ],
   "note": "Empirical lagged return associations only; not causal relationships."
 }
