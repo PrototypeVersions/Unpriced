@@ -1,25 +1,25 @@
 {
   "status": "live",
-  "asOf": "2026-12-17T17:25:22.133140-05:00",
-  "sessionDate": "2026-12-17",
+  "asOf": "2026-12-18T17:22:25.120829-05:00",
+  "sessionDate": "2026-12-18",
   "regime": "mixed",
   "metrics": {
-    "spy5dReturn": 0.022232,
-    "spy20dReturn": -0.015147,
+    "spy5dReturn": 0.031335,
+    "spy20dReturn": 0.016092,
     "breadthAbove20dMA": 0.0,
-    "crossSectionDispersion20d": 0.03325,
-    "spyRealizedVol20d": 0.305255,
-    "vix": 20.38,
-    "tenYearYield": 4.971,
-    "tenYear20dChange": -0.095,
+    "crossSectionDispersion20d": 0.030978,
+    "spyRealizedVol20d": 0.299436,
+    "vix": 17.39,
+    "tenYearYield": 4.979,
+    "tenYear20dChange": -0.073,
     "sectorRelative20d": {
-      "QQQ": 0.027095,
-      "SMH": 0.034166,
-      "XLF": -0.023315,
-      "XLE": -0.027275,
-      "XLV": -0.003455,
-      "XLI": 0.008952,
-      "XLU": -0.003912
+      "QQQ": 0.03485,
+      "SMH": 0.035597,
+      "XLF": -0.028147,
+      "XLE": -0.029888,
+      "XLV": -0.012824,
+      "XLI": 0.012539,
+      "XLU": -0.017022
     }
   },
   "interpretation": {
