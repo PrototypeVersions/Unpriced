@@ -1,73 +1,73 @@
 {
   "status": "live",
-  "asOf": "2026-12-21T19:58:25.118480-05:00",
-  "sessionDate": "2026-12-21",
+  "asOf": "2026-12-22T18:29:45.009589-05:00",
+  "sessionDate": "2026-12-22",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2229
-    },
-    {
-      "from": "MSFT",
-      "to": "AMZN",
-      "lag1Correlation": 0.2199
+      "lag1Correlation": 0.2269
     },
     {
       "from": "BAC",
       "to": "COST",
-      "lag1Correlation": 0.2198
+      "lag1Correlation": 0.2223
     },
     {
-      "from": "GOOGL",
-      "to": "PLTR",
-      "lag1Correlation": 0.2156
-    },
-    {
-      "from": "QCOM",
-      "to": "UNH",
-      "lag1Correlation": 0.2146
-    },
-    {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.2139
+      "from": "MSFT",
+      "to": "AMZN",
+      "lag1Correlation": 0.2216
     },
     {
       "from": "XOM",
       "to": "JPM",
-      "lag1Correlation": 0.2118
+      "lag1Correlation": 0.2187
     },
     {
-      "from": "ORCL",
-      "to": "IBM",
-      "lag1Correlation": 0.2074
+      "from": "QCOM",
+      "to": "UNH",
+      "lag1Correlation": 0.2178
+    },
+    {
+      "from": "GOOGL",
+      "to": "PLTR",
+      "lag1Correlation": 0.2143
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.21
     },
     {
       "from": "JPM",
       "to": "COST",
-      "lag1Correlation": 0.2062
+      "lag1Correlation": 0.2084
+    },
+    {
+      "from": "ORCL",
+      "to": "IBM",
+      "lag1Correlation": 0.2075
     },
     {
       "from": "CRM",
       "to": "CVX",
-      "lag1Correlation": 0.1987
-    },
-    {
-      "from": "ASML",
-      "to": "UNH",
-      "lag1Correlation": 0.1901
-    },
-    {
-      "from": "META",
-      "to": "AAPL",
-      "lag1Correlation": 0.1877
+      "lag1Correlation": 0.2022
     },
     {
       "from": "PANW",
       "to": "XOM",
-      "lag1Correlation": 0.1861
+      "lag1Correlation": 0.1886
+    },
+    {
+      "from": "ASML",
+      "to": "UNH",
+      "lag1Correlation": 0.1883
+    },
+    {
+      "from": "META",
+      "to": "AAPL",
+      "lag1Correlation": 0.1872
     }
   ],
   "gaps": [],
