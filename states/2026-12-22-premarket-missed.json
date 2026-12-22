@@ -1,0 +1,6 @@
+{
+  "cycle": "premarket-missed",
+  "at": "2026-12-22T15:03:04.691998-05:00",
+  "sessionDate": "2026-12-22",
+  "reason": "Scheduler arrived after market open; no retrospective premarket gate."
+}
