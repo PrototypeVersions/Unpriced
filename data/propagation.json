@@ -1,94 +1,75 @@
 {
   "status": "live",
-  "asOf": "2026-12-18T17:22:25.987517-05:00",
-  "sessionDate": "2026-12-18",
+  "asOf": "2026-12-21T19:58:25.118480-05:00",
+  "sessionDate": "2026-12-21",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.223
-    },
-    {
-      "from": "GOOGL",
-      "to": "PLTR",
-      "lag1Correlation": 0.2145
-    },
-    {
-      "from": "QCOM",
-      "to": "UNH",
-      "lag1Correlation": 0.2145
+      "lag1Correlation": 0.2229
     },
     {
       "from": "MSFT",
       "to": "AMZN",
-      "lag1Correlation": 0.2141
-    },
-    {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.2112
-    },
-    {
-      "from": "ORCL",
-      "to": "IBM",
-      "lag1Correlation": 0.2107
-    },
-    {
-      "from": "XOM",
-      "to": "JPM",
-      "lag1Correlation": 0.2099
-    },
-    {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.2039
+      "lag1Correlation": 0.2199
     },
     {
       "from": "BAC",
       "to": "COST",
-      "lag1Correlation": 0.202
+      "lag1Correlation": 0.2198
+    },
+    {
+      "from": "GOOGL",
+      "to": "PLTR",
+      "lag1Correlation": 0.2156
+    },
+    {
+      "from": "QCOM",
+      "to": "UNH",
+      "lag1Correlation": 0.2146
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.2139
+    },
+    {
+      "from": "XOM",
+      "to": "JPM",
+      "lag1Correlation": 0.2118
+    },
+    {
+      "from": "ORCL",
+      "to": "IBM",
+      "lag1Correlation": 0.2074
     },
     {
       "from": "JPM",
       "to": "COST",
-      "lag1Correlation": 0.1988
+      "lag1Correlation": 0.2062
     },
     {
-      "from": "PANW",
-      "to": "XOM",
-      "lag1Correlation": 0.1887
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.1987
     },
     {
       "from": "ASML",
       "to": "UNH",
-      "lag1Correlation": 0.1878
+      "lag1Correlation": 0.1901
     },
     {
       "from": "META",
       "to": "AAPL",
-      "lag1Correlation": 0.1856
+      "lag1Correlation": 0.1877
     },
     {
-      "from": "XOM",
-      "to": "GS",
-      "lag1Correlation": 0.1806
-    },
-    {
-      "from": "V",
-      "to": "COST",
-      "lag1Correlation": 0.1801
+      "from": "PANW",
+      "to": "XOM",
+      "lag1Correlation": 0.1861
     }
   ],
-  "gaps": [
-    {
-      "leader": "XOM",
-      "lagger": "GS",
-      "leaderMoveZ": 1.62,
-      "laggerMoveZ": 0.564,
-      "lag1Correlation": 0.1806,
-      "direction": "positive-follow-through"
-    }
-  ],
+  "gaps": [],
   "note": "Empirical lagged return associations only; not causal relationships."
 }

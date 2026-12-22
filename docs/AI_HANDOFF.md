@@ -81,10 +81,10 @@ Likely V2 directions include better point-in-time/licensed data, analyst estimat
 _Generated from `config.json`, `data/system.json`, and immutable files under `forecasts/`. Do not hand-edit this block._
 
 - **System status:** `live`; phase `live-forward-experiment`; live since: 2026-11-02T20:11:56.438996-05:00.
-- **Last successful cycle:** 2026-12-18T17:22:25.108268-05:00; **last recorded error:** none.
-- **Forward record:** 25 immutable close snapshots; 2160 official forecast observations; 2000 resolved live observations.
-- **V2 development checkpoint:** checkpoint reached (25 immutable close snapshots; ≥ 20).
-- **Adaptive ensemble status:** eligible (2000/100 resolved live predictions).
+- **Last successful cycle:** 2026-12-21T19:58:23.612673-05:00; **last recorded error:** none.
+- **Forward record:** 26 immutable close snapshots; 2160 official forecast observations; 2040 resolved live observations.
+- **V2 development checkpoint:** checkpoint reached (26 immutable close snapshots; ≥ 20).
+- **Adaptive ensemble status:** eligible (2040/100 resolved live predictions).
 - **Official schedule (America/New_York):** premarket 08:45; paper execution 09:35; normal close 16:35; early close 13:35.
 - **Forecast target:** relative to `SPY` at 1, 5, 20 trading-session horizons; website display minimum 55.0%.
 - **Portfolio gates:** entry probability ≥ 60.0%; exit probability ≤ 52.0%; expected excess-return entry floor 0.4%.
