@@ -13,24 +13,24 @@
   },
   "weightSource": "adaptive-live-brier",
   "liveResolvedPredictionCountUsedForWeights": 2080,
-  "lastTrainedAt": "2026-12-22T18:29:43.830536-05:00",
+  "lastTrainedAt": "2026-12-23T18:27:20.241278-05:00",
   "trainingWindow": [
     {
       "horizon": 1,
-      "rows": 30040,
-      "start": "2023-12-22",
+      "rows": 30000,
+      "start": "2023-12-26",
       "end": "2026-12-21"
     },
     {
       "horizon": 5,
-      "rows": 29880,
-      "start": "2023-12-22",
+      "rows": 29840,
+      "start": "2023-12-26",
       "end": "2026-12-15"
     },
     {
       "horizon": 20,
-      "rows": 29280,
-      "start": "2023-12-22",
+      "rows": 29240,
+      "start": "2023-12-26",
       "end": "2026-11-23"
     }
   ],

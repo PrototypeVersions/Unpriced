@@ -14,6 +14,6 @@
     "entryPrice": null,
     "auditNote": "The Nov 3 benchmark was first initialized by an hours-late execution run; see states/2026-11-03-execution-audit.json. Awaiting a timely forward start."
   },
-  "lastMarkedAt": "2026-12-22T18:29:43.830536-05:00",
+  "lastMarkedAt": "2026-12-23T18:27:20.241278-05:00",
   "note": "Forward-only paper experiment. No trade is backfilled before the first scheduled live execution."
 }

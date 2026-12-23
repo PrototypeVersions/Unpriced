@@ -1,0 +1,36 @@
+{
+  "cycle": "post-close",
+  "at": "2026-12-23T18:27:20.241278-05:00",
+  "marketState": {
+    "status": "live",
+    "asOf": "2026-12-23T18:27:20.266618-05:00",
+    "sessionDate": "2026-12-23",
+    "regime": "risk-on",
+    "metrics": {
+      "spy5dReturn": 0.070094,
+      "spy20dReturn": 0.020137,
+      "breadthAbove20dMA": 0.0,
+      "crossSectionDispersion20d": 0.026361,
+      "spyRealizedVol20d": 0.21072,
+      "vix": 15.68,
+      "tenYearYield": 5.028,
+      "tenYear20dChange": 0.11,
+      "sectorRelative20d": {
+        "QQQ": 0.021969,
+        "SMH": -0.03601,
+        "XLF": -0.018588,
+        "XLE": 0.014615,
+        "XLV": -0.014208,
+        "XLI": 0.020827,
+        "XLU": -0.011226
+      }
+    },
+    "interpretation": {
+      "breadth": "narrow",
+      "dispersion": "moderate",
+      "volatility": "moderate"
+    }
+  },
+  "forecastSnapshotId": "2026-12-23-close-v1",
+  "plannedEntries": []
+}
