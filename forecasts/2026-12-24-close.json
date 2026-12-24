@@ -1,0 +1,1717 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-12-24-close-v1",
+  "status": "published-live",
+  "publishedAt": "2026-12-24T18:12:07.695419-05:00",
+  "sessionDate": "2026-12-24",
+  "informationCutoff": "2026-12-24 official NYSE close",
+  "modelVersion": "v1.0.0",
+  "ensembleWeights": {
+    "broad_logit": 0.35605508,
+    "boosted": 0.32587208,
+    "momentum_logit": 0.31807284
+  },
+  "trainingRanges": [
+    {
+      "horizon": 1,
+      "rows": 30080,
+      "start": "2023-12-26",
+      "end": "2026-12-23"
+    },
+    {
+      "horizon": 5,
+      "rows": 29920,
+      "start": "2023-12-26",
+      "end": "2026-12-17"
+    },
+    {
+      "horizon": 20,
+      "rows": 29320,
+      "start": "2023-12-26",
+      "end": "2026-11-25"
+    }
+  ],
+  "forecastDefinition": "Relative performance versus SPY from publication close to future close.",
+  "forecasts": [
+    {
+      "ticker": "HD",
+      "pOutperform": 0.52891,
+      "direction": "outperform",
+      "directionProbability": 0.52891,
+      "expectedExcessReturn": -0.000304,
+      "modelProbabilities": {
+        "broad_logit": 0.543877,
+        "boosted": 0.525322,
+        "momentum_logit": 0.51583
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 1
+    },
+    {
+      "ticker": "JNJ",
+      "pOutperform": 0.524789,
+      "direction": "outperform",
+      "directionProbability": 0.524789,
+      "expectedExcessReturn": -0.000417,
+      "modelProbabilities": {
+        "broad_logit": 0.532484,
+        "boosted": 0.533728,
+        "momentum_logit": 0.507018
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 1
+    },
+    {
+      "ticker": "CRM",
+      "pOutperform": 0.522399,
+      "direction": "outperform",
+      "directionProbability": 0.522399,
+      "expectedExcessReturn": 3.9e-05,
+      "modelProbabilities": {
+        "broad_logit": 0.5308,
+        "boosted": 0.526392,
+        "momentum_logit": 0.508905
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 1
+    },
+    {
+      "ticker": "CRWD",
+      "pOutperform": 0.479811,
+      "direction": "underperform",
+      "directionProbability": 0.520189,
+      "expectedExcessReturn": 0.000794,
+      "modelProbabilities": {
+        "broad_logit": 0.493432,
+        "boosted": 0.461695,
+        "momentum_logit": 0.483123
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 1
+    },
+    {
+      "ticker": "WMT",
+      "pOutperform": 0.519335,
+      "direction": "outperform",
+      "directionProbability": 0.519335,
+      "expectedExcessReturn": -0.000214,
+      "modelProbabilities": {
+        "broad_logit": 0.536673,
+        "boosted": 0.510259,
+        "momentum_logit": 0.509224
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 1
+    },
+    {
+      "ticker": "LLY",
+      "pOutperform": 0.519066,
+      "direction": "outperform",
+      "directionProbability": 0.519066,
+      "expectedExcessReturn": -0.000257,
+      "modelProbabilities": {
+        "broad_logit": 0.5399,
+        "boosted": 0.503673,
+        "momentum_logit": 0.511515
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 1
+    },
+    {
+      "ticker": "PANW",
+      "pOutperform": 0.482552,
+      "direction": "underperform",
+      "directionProbability": 0.517448,
+      "expectedExcessReturn": 0.001162,
+      "modelProbabilities": {
+        "broad_logit": 0.501636,
+        "boosted": 0.458089,
+        "momentum_logit": 0.486251
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "INTC",
+      "pOutperform": 0.482846,
+      "direction": "underperform",
+      "directionProbability": 0.517154,
+      "expectedExcessReturn": 0.001133,
+      "modelProbabilities": {
+        "broad_logit": 0.501748,
+        "boosted": 0.450121,
+        "momentum_logit": 0.495215
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "UBER",
+      "pOutperform": 0.516902,
+      "direction": "outperform",
+      "directionProbability": 0.516902,
+      "expectedExcessReturn": -0.000586,
+      "modelProbabilities": {
+        "broad_logit": 0.521252,
+        "boosted": 0.529582,
+        "momentum_logit": 0.499043
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "AMD",
+      "pOutperform": 0.483287,
+      "direction": "underperform",
+      "directionProbability": 0.516713,
+      "expectedExcessReturn": 0.001944,
+      "modelProbabilities": {
+        "broad_logit": 0.513503,
+        "boosted": 0.429347,
+        "momentum_logit": 0.504725
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "ANET",
+      "pOutperform": 0.483373,
+      "direction": "underperform",
+      "directionProbability": 0.516627,
+      "expectedExcessReturn": 0.001065,
+      "modelProbabilities": {
+        "broad_logit": 0.501091,
+        "boosted": 0.464295,
+        "momentum_logit": 0.483086
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "NOW",
+      "pOutperform": 0.515308,
+      "direction": "outperform",
+      "directionProbability": 0.515308,
+      "expectedExcessReturn": -3.1e-05,
+      "modelProbabilities": {
+        "broad_logit": 0.515955,
+        "boosted": 0.532063,
+        "momentum_logit": 0.497417
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "AVGO",
+      "pOutperform": 0.487055,
+      "direction": "underperform",
+      "directionProbability": 0.512945,
+      "expectedExcessReturn": 0.001294,
+      "modelProbabilities": {
+        "broad_logit": 0.512921,
+        "boosted": 0.450171,
+        "momentum_logit": 0.495889
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "NFLX",
+      "pOutperform": 0.487754,
+      "direction": "underperform",
+      "directionProbability": 0.512246,
+      "expectedExcessReturn": -0.000312,
+      "modelProbabilities": {
+        "broad_logit": 0.506715,
+        "boosted": 0.468188,
+        "momentum_logit": 0.486575
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "ORCL",
+      "pOutperform": 0.487781,
+      "direction": "underperform",
+      "directionProbability": 0.512219,
+      "expectedExcessReturn": 0.001179,
+      "modelProbabilities": {
+        "broad_logit": 0.51537,
+        "boosted": 0.447241,
+        "momentum_logit": 0.49843
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "GE",
+      "pOutperform": 0.487818,
+      "direction": "underperform",
+      "directionProbability": 0.512182,
+      "expectedExcessReturn": -0.000126,
+      "modelProbabilities": {
+        "broad_logit": 0.512166,
+        "boosted": 0.457953,
+        "momentum_logit": 0.49116
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "COST",
+      "pOutperform": 0.511531,
+      "direction": "outperform",
+      "directionProbability": 0.511531,
+      "expectedExcessReturn": -0.000349,
+      "modelProbabilities": {
+        "broad_logit": 0.535895,
+        "boosted": 0.487093,
+        "momentum_logit": 0.509296
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "CAT",
+      "pOutperform": 0.489431,
+      "direction": "underperform",
+      "directionProbability": 0.510569,
+      "expectedExcessReturn": 0.000196,
+      "modelProbabilities": {
+        "broad_logit": 0.505105,
+        "boosted": 0.4722,
+        "momentum_logit": 0.489538
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "NVDA",
+      "pOutperform": 0.489537,
+      "direction": "underperform",
+      "directionProbability": 0.510463,
+      "expectedExcessReturn": 0.000355,
+      "modelProbabilities": {
+        "broad_logit": 0.501593,
+        "boosted": 0.473677,
+        "momentum_logit": 0.49229
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "META",
+      "pOutperform": 0.490098,
+      "direction": "underperform",
+      "directionProbability": 0.509902,
+      "expectedExcessReturn": 0.000296,
+      "modelProbabilities": {
+        "broad_logit": 0.512197,
+        "boosted": 0.464515,
+        "momentum_logit": 0.491569
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "UNH",
+      "pOutperform": 0.50928,
+      "direction": "outperform",
+      "directionProbability": 0.50928,
+      "expectedExcessReturn": 4.5e-05,
+      "modelProbabilities": {
+        "broad_logit": 0.531437,
+        "boosted": 0.488245,
+        "momentum_logit": 0.506028
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "MU",
+      "pOutperform": 0.490966,
+      "direction": "underperform",
+      "directionProbability": 0.509034,
+      "expectedExcessReturn": 0.002897,
+      "modelProbabilities": {
+        "broad_logit": 0.52264,
+        "boosted": 0.436096,
+        "momentum_logit": 0.511726
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "MSFT",
+      "pOutperform": 0.491474,
+      "direction": "underperform",
+      "directionProbability": 0.508526,
+      "expectedExcessReturn": -0.000439,
+      "modelProbabilities": {
+        "broad_logit": 0.514094,
+        "boosted": 0.463247,
+        "momentum_logit": 0.495071
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "GOOGL",
+      "pOutperform": 0.492066,
+      "direction": "underperform",
+      "directionProbability": 0.507934,
+      "expectedExcessReturn": 0.000103,
+      "modelProbabilities": {
+        "broad_logit": 0.510621,
+        "boosted": 0.471675,
+        "momentum_logit": 0.492187
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "AMZN",
+      "pOutperform": 0.50655,
+      "direction": "outperform",
+      "directionProbability": 0.50655,
+      "expectedExcessReturn": -0.000136,
+      "modelProbabilities": {
+        "broad_logit": 0.518377,
+        "boosted": 0.504156,
+        "momentum_logit": 0.495763
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "V",
+      "pOutperform": 0.506475,
+      "direction": "outperform",
+      "directionProbability": 0.506475,
+      "expectedExcessReturn": -0.000346,
+      "modelProbabilities": {
+        "broad_logit": 0.530655,
+        "boosted": 0.483432,
+        "momentum_logit": 0.503015
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "MA",
+      "pOutperform": 0.506292,
+      "direction": "outperform",
+      "directionProbability": 0.506292,
+      "expectedExcessReturn": -0.000428,
+      "modelProbabilities": {
+        "broad_logit": 0.530495,
+        "boosted": 0.483432,
+        "momentum_logit": 0.502619
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "GS",
+      "pOutperform": 0.505898,
+      "direction": "outperform",
+      "directionProbability": 0.505898,
+      "expectedExcessReturn": 5.8e-05,
+      "modelProbabilities": {
+        "broad_logit": 0.526765,
+        "boosted": 0.485251,
+        "momentum_logit": 0.503692
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "IBM",
+      "pOutperform": 0.494792,
+      "direction": "underperform",
+      "directionProbability": 0.505208,
+      "expectedExcessReturn": 0.000423,
+      "modelProbabilities": {
+        "broad_logit": 0.523262,
+        "boosted": 0.458143,
+        "momentum_logit": 0.50047
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "BAC",
+      "pOutperform": 0.50455,
+      "direction": "outperform",
+      "directionProbability": 0.50455,
+      "expectedExcessReturn": -0.000274,
+      "modelProbabilities": {
+        "broad_logit": 0.523659,
+        "boosted": 0.488307,
+        "momentum_logit": 0.499802
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "PLTR",
+      "pOutperform": 0.495668,
+      "direction": "underperform",
+      "directionProbability": 0.504332,
+      "expectedExcessReturn": 0.000489,
+      "modelProbabilities": {
+        "broad_logit": 0.504264,
+        "boosted": 0.494401,
+        "momentum_logit": 0.487346
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "TSM",
+      "pOutperform": 0.496395,
+      "direction": "underperform",
+      "directionProbability": 0.503605,
+      "expectedExcessReturn": 0.00075,
+      "modelProbabilities": {
+        "broad_logit": 0.520982,
+        "boosted": 0.46098,
+        "momentum_logit": 0.505155
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "ASML",
+      "pOutperform": 0.496548,
+      "direction": "underperform",
+      "directionProbability": 0.503452,
+      "expectedExcessReturn": 0.000882,
+      "modelProbabilities": {
+        "broad_logit": 0.522345,
+        "boosted": 0.458577,
+        "momentum_logit": 0.506571
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "QCOM",
+      "pOutperform": 0.496994,
+      "direction": "underperform",
+      "directionProbability": 0.503006,
+      "expectedExcessReturn": 0.000887,
+      "modelProbabilities": {
+        "broad_logit": 0.526462,
+        "boosted": 0.452025,
+        "momentum_logit": 0.510078
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "AAPL",
+      "pOutperform": 0.502992,
+      "direction": "outperform",
+      "directionProbability": 0.502992,
+      "expectedExcessReturn": -0.00049,
+      "modelProbabilities": {
+        "broad_logit": 0.525048,
+        "boosted": 0.481036,
+        "momentum_logit": 0.500797
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "JPM",
+      "pOutperform": 0.502991,
+      "direction": "outperform",
+      "directionProbability": 0.502991,
+      "expectedExcessReturn": -0.000359,
+      "modelProbabilities": {
+        "broad_logit": 0.523407,
+        "boosted": 0.483409,
+        "momentum_logit": 0.5002
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "AMAT",
+      "pOutperform": 0.501625,
+      "direction": "outperform",
+      "directionProbability": 0.501625,
+      "expectedExcessReturn": 0.001528,
+      "modelProbabilities": {
+        "broad_logit": 0.525441,
+        "boosted": 0.463423,
+        "momentum_logit": 0.514104
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "CVX",
+      "pOutperform": 0.498998,
+      "direction": "underperform",
+      "directionProbability": 0.501002,
+      "expectedExcessReturn": -0.000527,
+      "modelProbabilities": {
+        "broad_logit": 0.517417,
+        "boosted": 0.481583,
+        "momentum_logit": 0.49622
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "TSLA",
+      "pOutperform": 0.500863,
+      "direction": "outperform",
+      "directionProbability": 0.500863,
+      "expectedExcessReturn": 0.00031,
+      "modelProbabilities": {
+        "broad_logit": 0.517639,
+        "boosted": 0.482007,
+        "momentum_logit": 0.501402
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 1
+    },
+    {
+      "ticker": "XOM",
+      "pOutperform": 0.499846,
+      "direction": "underperform",
+      "directionProbability": 0.500154,
+      "expectedExcessReturn": -0.000416,
+      "modelProbabilities": {
+        "broad_logit": 0.514814,
+        "boosted": 0.48905,
+        "momentum_logit": 0.49415
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 1
+    },
+    {
+      "ticker": "CRM",
+      "pOutperform": 0.581575,
+      "direction": "outperform",
+      "directionProbability": 0.581575,
+      "expectedExcessReturn": -0.001026,
+      "modelProbabilities": {
+        "broad_logit": 0.497147,
+        "boosted": 0.751568,
+        "momentum_logit": 0.501923
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "NOW",
+      "pOutperform": 0.558607,
+      "direction": "outperform",
+      "directionProbability": 0.558607,
+      "expectedExcessReturn": 0.000412,
+      "modelProbabilities": {
+        "broad_logit": 0.497023,
+        "boosted": 0.685464,
+        "momentum_logit": 0.497579
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "INTC",
+      "pOutperform": 0.445485,
+      "direction": "underperform",
+      "directionProbability": 0.554515,
+      "expectedExcessReturn": 0.009877,
+      "modelProbabilities": {
+        "broad_logit": 0.519164,
+        "boosted": 0.303462,
+        "momentum_logit": 0.508513
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "MU",
+      "pOutperform": 0.554133,
+      "direction": "outperform",
+      "directionProbability": 0.554133,
+      "expectedExcessReturn": 0.017977,
+      "modelProbabilities": {
+        "broad_logit": 0.548625,
+        "boosted": 0.582434,
+        "momentum_logit": 0.531302
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "QCOM",
+      "pOutperform": 0.451623,
+      "direction": "underperform",
+      "directionProbability": 0.548377,
+      "expectedExcessReturn": 0.005191,
+      "modelProbabilities": {
+        "broad_logit": 0.513198,
+        "boosted": 0.329302,
+        "momentum_logit": 0.508015
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "TSLA",
+      "pOutperform": 0.452754,
+      "direction": "underperform",
+      "directionProbability": 0.547246,
+      "expectedExcessReturn": 0.002612,
+      "modelProbabilities": {
+        "broad_logit": 0.501222,
+        "boosted": 0.355446,
+        "momentum_logit": 0.498192
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "NVDA",
+      "pOutperform": 0.454109,
+      "direction": "underperform",
+      "directionProbability": 0.545891,
+      "expectedExcessReturn": 0.004823,
+      "modelProbabilities": {
+        "broad_logit": 0.504048,
+        "boosted": 0.357906,
+        "momentum_logit": 0.496769
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "LLY",
+      "pOutperform": 0.543453,
+      "direction": "outperform",
+      "directionProbability": 0.543453,
+      "expectedExcessReturn": -0.002971,
+      "modelProbabilities": {
+        "broad_logit": 0.496347,
+        "boosted": 0.63521,
+        "momentum_logit": 0.502177
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "AMAT",
+      "pOutperform": 0.458494,
+      "direction": "underperform",
+      "directionProbability": 0.541506,
+      "expectedExcessReturn": 0.009631,
+      "modelProbabilities": {
+        "broad_logit": 0.52718,
+        "boosted": 0.324826,
+        "momentum_logit": 0.518551
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "WMT",
+      "pOutperform": 0.461779,
+      "direction": "underperform",
+      "directionProbability": 0.538221,
+      "expectedExcessReturn": -0.003374,
+      "modelProbabilities": {
+        "broad_logit": 0.48999,
+        "boosted": 0.395435,
+        "momentum_logit": 0.49817
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "COST",
+      "pOutperform": 0.53503,
+      "direction": "outperform",
+      "directionProbability": 0.53503,
+      "expectedExcessReturn": -0.003169,
+      "modelProbabilities": {
+        "broad_logit": 0.493286,
+        "boosted": 0.615016,
+        "momentum_logit": 0.499813
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "CRWD",
+      "pOutperform": 0.466478,
+      "direction": "underperform",
+      "directionProbability": 0.533522,
+      "expectedExcessReturn": 0.008128,
+      "modelProbabilities": {
+        "broad_logit": 0.508409,
+        "boosted": 0.391304,
+        "momentum_logit": 0.496558
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "MA",
+      "pOutperform": 0.468747,
+      "direction": "underperform",
+      "directionProbability": 0.531253,
+      "expectedExcessReturn": -0.00335,
+      "modelProbabilities": {
+        "broad_logit": 0.490186,
+        "boosted": 0.418504,
+        "momentum_logit": 0.496224
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "AAPL",
+      "pOutperform": 0.530971,
+      "direction": "outperform",
+      "directionProbability": 0.530971,
+      "expectedExcessReturn": -0.003008,
+      "modelProbabilities": {
+        "broad_logit": 0.489655,
+        "boosted": 0.610768,
+        "momentum_logit": 0.495466
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "AMD",
+      "pOutperform": 0.530447,
+      "direction": "outperform",
+      "directionProbability": 0.530447,
+      "expectedExcessReturn": 0.013619,
+      "modelProbabilities": {
+        "broad_logit": 0.533663,
+        "boosted": 0.539057,
+        "momentum_logit": 0.518028
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "GOOGL",
+      "pOutperform": 0.470553,
+      "direction": "underperform",
+      "directionProbability": 0.529447,
+      "expectedExcessReturn": 0.002123,
+      "modelProbabilities": {
+        "broad_logit": 0.499181,
+        "boosted": 0.412699,
+        "momentum_logit": 0.49778
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "MSFT",
+      "pOutperform": 0.470618,
+      "direction": "underperform",
+      "directionProbability": 0.529382,
+      "expectedExcessReturn": -0.001402,
+      "modelProbabilities": {
+        "broad_logit": 0.490735,
+        "boosted": 0.427512,
+        "momentum_logit": 0.492261
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "V",
+      "pOutperform": 0.471268,
+      "direction": "underperform",
+      "directionProbability": 0.528732,
+      "expectedExcessReturn": -0.002796,
+      "modelProbabilities": {
+        "broad_logit": 0.491977,
+        "boosted": 0.422971,
+        "momentum_logit": 0.49757
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "AVGO",
+      "pOutperform": 0.472655,
+      "direction": "underperform",
+      "directionProbability": 0.527345,
+      "expectedExcessReturn": 0.009063,
+      "modelProbabilities": {
+        "broad_logit": 0.517804,
+        "boosted": 0.387852,
+        "momentum_logit": 0.508997
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "AMZN",
+      "pOutperform": 0.525222,
+      "direction": "outperform",
+      "directionProbability": 0.525222,
+      "expectedExcessReturn": 0.000107,
+      "modelProbabilities": {
+        "broad_logit": 0.496325,
+        "boosted": 0.583159,
+        "momentum_logit": 0.498211
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "UBER",
+      "pOutperform": 0.524126,
+      "direction": "outperform",
+      "directionProbability": 0.524126,
+      "expectedExcessReturn": -0.002988,
+      "modelProbabilities": {
+        "broad_logit": 0.489225,
+        "boosted": 0.591006,
+        "momentum_logit": 0.494674
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "UNH",
+      "pOutperform": 0.522194,
+      "direction": "outperform",
+      "directionProbability": 0.522194,
+      "expectedExcessReturn": -0.000176,
+      "modelProbabilities": {
+        "broad_logit": 0.501779,
+        "boosted": 0.561262,
+        "momentum_logit": 0.505022
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "ORCL",
+      "pOutperform": 0.478516,
+      "direction": "underperform",
+      "directionProbability": 0.521484,
+      "expectedExcessReturn": 0.007856,
+      "modelProbabilities": {
+        "broad_logit": 0.516577,
+        "boosted": 0.407892,
+        "momentum_logit": 0.508265
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "ANET",
+      "pOutperform": 0.520282,
+      "direction": "outperform",
+      "directionProbability": 0.520282,
+      "expectedExcessReturn": 0.008755,
+      "modelProbabilities": {
+        "broad_logit": 0.512692,
+        "boosted": 0.544908,
+        "momentum_logit": 0.503549
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "JNJ",
+      "pOutperform": 0.480654,
+      "direction": "underperform",
+      "directionProbability": 0.519346,
+      "expectedExcessReturn": -0.002931,
+      "modelProbabilities": {
+        "broad_logit": 0.494391,
+        "boosted": 0.446263,
+        "momentum_logit": 0.500511
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "CAT",
+      "pOutperform": 0.481391,
+      "direction": "underperform",
+      "directionProbability": 0.518609,
+      "expectedExcessReturn": 0.003633,
+      "modelProbabilities": {
+        "broad_logit": 0.502693,
+        "boosted": 0.440382,
+        "momentum_logit": 0.499559
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "GS",
+      "pOutperform": 0.518225,
+      "direction": "outperform",
+      "directionProbability": 0.518225,
+      "expectedExcessReturn": 0.000583,
+      "modelProbabilities": {
+        "broad_logit": 0.502442,
+        "boosted": 0.548794,
+        "momentum_logit": 0.504574
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "HD",
+      "pOutperform": 0.517945,
+      "direction": "outperform",
+      "directionProbability": 0.517945,
+      "expectedExcessReturn": -0.003555,
+      "modelProbabilities": {
+        "broad_logit": 0.495995,
+        "boosted": 0.556111,
+        "momentum_logit": 0.503414
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "BAC",
+      "pOutperform": 0.485553,
+      "direction": "underperform",
+      "directionProbability": 0.514447,
+      "expectedExcessReturn": -0.00151,
+      "modelProbabilities": {
+        "broad_logit": 0.494346,
+        "boosted": 0.462759,
+        "momentum_logit": 0.499064
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "GE",
+      "pOutperform": 0.485736,
+      "direction": "underperform",
+      "directionProbability": 0.514264,
+      "expectedExcessReturn": 0.000388,
+      "modelProbabilities": {
+        "broad_logit": 0.493167,
+        "boosted": 0.469967,
+        "momentum_logit": 0.493573
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "PLTR",
+      "pOutperform": 0.48658,
+      "direction": "underperform",
+      "directionProbability": 0.51342,
+      "expectedExcessReturn": 0.005352,
+      "modelProbabilities": {
+        "broad_logit": 0.505216,
+        "boosted": 0.453631,
+        "momentum_logit": 0.499475
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "NFLX",
+      "pOutperform": 0.48721,
+      "direction": "underperform",
+      "directionProbability": 0.51279,
+      "expectedExcessReturn": -0.000125,
+      "modelProbabilities": {
+        "broad_logit": 0.490537,
+        "boosted": 0.478938,
+        "momentum_logit": 0.491958
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "XOM",
+      "pOutperform": 0.487355,
+      "direction": "underperform",
+      "directionProbability": 0.512645,
+      "expectedExcessReturn": -0.001468,
+      "modelProbabilities": {
+        "broad_logit": 0.489922,
+        "boosted": 0.478808,
+        "momentum_logit": 0.493237
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "CVX",
+      "pOutperform": 0.489081,
+      "direction": "underperform",
+      "directionProbability": 0.510919,
+      "expectedExcessReturn": -0.002189,
+      "modelProbabilities": {
+        "broad_logit": 0.489537,
+        "boosted": 0.484616,
+        "momentum_logit": 0.493146
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 5
+    },
+    {
+      "ticker": "PANW",
+      "pOutperform": 0.489644,
+      "direction": "underperform",
+      "directionProbability": 0.510356,
+      "expectedExcessReturn": 0.009379,
+      "modelProbabilities": {
+        "broad_logit": 0.51405,
+        "boosted": 0.45065,
+        "momentum_logit": 0.502274
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "TSM",
+      "pOutperform": 0.510207,
+      "direction": "outperform",
+      "directionProbability": 0.510207,
+      "expectedExcessReturn": 0.005433,
+      "modelProbabilities": {
+        "broad_logit": 0.51374,
+        "boosted": 0.507288,
+        "momentum_logit": 0.509243
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 5
+    },
+    {
+      "ticker": "META",
+      "pOutperform": 0.493822,
+      "direction": "underperform",
+      "directionProbability": 0.506178,
+      "expectedExcessReturn": 0.003452,
+      "modelProbabilities": {
+        "broad_logit": 0.504271,
+        "boosted": 0.474822,
+        "momentum_logit": 0.501593
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "IBM",
+      "pOutperform": 0.498501,
+      "direction": "underperform",
+      "directionProbability": 0.501499,
+      "expectedExcessReturn": 0.00257,
+      "modelProbabilities": {
+        "broad_logit": 0.503668,
+        "boosted": 0.490075,
+        "momentum_logit": 0.501351
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "ASML",
+      "pOutperform": 0.501346,
+      "direction": "outperform",
+      "directionProbability": 0.501346,
+      "expectedExcessReturn": 0.005997,
+      "modelProbabilities": {
+        "broad_logit": 0.515185,
+        "boosted": 0.476183,
+        "momentum_logit": 0.511636
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 5
+    },
+    {
+      "ticker": "JPM",
+      "pOutperform": 0.500601,
+      "direction": "outperform",
+      "directionProbability": 0.500601,
+      "expectedExcessReturn": -0.00177,
+      "modelProbabilities": {
+        "broad_logit": 0.493828,
+        "boosted": 0.510371,
+        "momentum_logit": 0.498174
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 5
+    },
+    {
+      "ticker": "MU",
+      "pOutperform": 0.655971,
+      "direction": "outperform",
+      "directionProbability": 0.655971,
+      "expectedExcessReturn": 0.084258,
+      "modelProbabilities": {
+        "broad_logit": 0.684311,
+        "boosted": 0.671683,
+        "momentum_logit": 0.608151
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "WMT",
+      "pOutperform": 0.356538,
+      "direction": "underperform",
+      "directionProbability": 0.643462,
+      "expectedExcessReturn": -0.012338,
+      "modelProbabilities": {
+        "broad_logit": 0.417291,
+        "boosted": 0.189333,
+        "momentum_logit": 0.459834
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "HD",
+      "pOutperform": 0.370911,
+      "direction": "underperform",
+      "directionProbability": 0.629089,
+      "expectedExcessReturn": -0.013541,
+      "modelProbabilities": {
+        "broad_logit": 0.421389,
+        "boosted": 0.227351,
+        "momentum_logit": 0.461487
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "AVGO",
+      "pOutperform": 0.625829,
+      "direction": "outperform",
+      "directionProbability": 0.625829,
+      "expectedExcessReturn": 0.053782,
+      "modelProbabilities": {
+        "broad_logit": 0.598082,
+        "boosted": 0.716123,
+        "momentum_logit": 0.56438
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "ANET",
+      "pOutperform": 0.614853,
+      "direction": "outperform",
+      "directionProbability": 0.614853,
+      "expectedExcessReturn": 0.056909,
+      "modelProbabilities": {
+        "broad_logit": 0.610881,
+        "boosted": 0.649304,
+        "momentum_logit": 0.584005
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "PANW",
+      "pOutperform": 0.613518,
+      "direction": "outperform",
+      "directionProbability": 0.613518,
+      "expectedExcessReturn": 0.064996,
+      "modelProbabilities": {
+        "broad_logit": 0.616755,
+        "boosted": 0.654101,
+        "momentum_logit": 0.568318
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "JNJ",
+      "pOutperform": 0.386966,
+      "direction": "underperform",
+      "directionProbability": 0.613034,
+      "expectedExcessReturn": -0.007688,
+      "modelProbabilities": {
+        "broad_logit": 0.443065,
+        "boosted": 0.238743,
+        "momentum_logit": 0.476026
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "MA",
+      "pOutperform": 0.387455,
+      "direction": "underperform",
+      "directionProbability": 0.612545,
+      "expectedExcessReturn": -0.005887,
+      "modelProbabilities": {
+        "broad_logit": 0.43751,
+        "boosted": 0.246614,
+        "momentum_logit": 0.475719
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "COST",
+      "pOutperform": 0.391583,
+      "direction": "underperform",
+      "directionProbability": 0.608417,
+      "expectedExcessReturn": -0.008674,
+      "modelProbabilities": {
+        "broad_logit": 0.432285,
+        "boosted": 0.272878,
+        "momentum_logit": 0.467637
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "AMD",
+      "pOutperform": 0.607982,
+      "direction": "outperform",
+      "directionProbability": 0.607982,
+      "expectedExcessReturn": 0.075488,
+      "modelProbabilities": {
+        "broad_logit": 0.651691,
+        "boosted": 0.597821,
+        "momentum_logit": 0.569464
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "V",
+      "pOutperform": 0.395437,
+      "direction": "underperform",
+      "directionProbability": 0.604563,
+      "expectedExcessReturn": -0.004072,
+      "modelProbabilities": {
+        "broad_logit": 0.444116,
+        "boosted": 0.258676,
+        "momentum_logit": 0.48106
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "PLTR",
+      "pOutperform": 0.588548,
+      "direction": "outperform",
+      "directionProbability": 0.588548,
+      "expectedExcessReturn": 0.041868,
+      "modelProbabilities": {
+        "broad_logit": 0.568834,
+        "boosted": 0.650968,
+        "momentum_logit": 0.546664
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "CRWD",
+      "pOutperform": 0.577527,
+      "direction": "outperform",
+      "directionProbability": 0.577527,
+      "expectedExcessReturn": 0.063792,
+      "modelProbabilities": {
+        "broad_logit": 0.610314,
+        "boosted": 0.573258,
+        "momentum_logit": 0.545199
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "ORCL",
+      "pOutperform": 0.565014,
+      "direction": "outperform",
+      "directionProbability": 0.565014,
+      "expectedExcessReturn": 0.049105,
+      "modelProbabilities": {
+        "broad_logit": 0.584232,
+        "boosted": 0.563218,
+        "momentum_logit": 0.545341
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "LLY",
+      "pOutperform": 0.4363,
+      "direction": "underperform",
+      "directionProbability": 0.5637,
+      "expectedExcessReturn": -0.007634,
+      "modelProbabilities": {
+        "broad_logit": 0.435691,
+        "boosted": 0.402905,
+        "momentum_logit": 0.471195
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "META",
+      "pOutperform": 0.558925,
+      "direction": "outperform",
+      "directionProbability": 0.558925,
+      "expectedExcessReturn": 0.028909,
+      "modelProbabilities": {
+        "broad_logit": 0.542638,
+        "boosted": 0.595191,
+        "momentum_logit": 0.540001
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "JPM",
+      "pOutperform": 0.459992,
+      "direction": "underperform",
+      "directionProbability": 0.540008,
+      "expectedExcessReturn": 0.000476,
+      "modelProbabilities": {
+        "broad_logit": 0.464956,
+        "boosted": 0.426779,
+        "momentum_logit": 0.488464
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "UBER",
+      "pOutperform": 0.46071,
+      "direction": "underperform",
+      "directionProbability": 0.53929,
+      "expectedExcessReturn": -0.003694,
+      "modelProbabilities": {
+        "broad_logit": 0.450607,
+        "boosted": 0.458507,
+        "momentum_logit": 0.474276
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "IBM",
+      "pOutperform": 0.537311,
+      "direction": "outperform",
+      "directionProbability": 0.537311,
+      "expectedExcessReturn": 0.025965,
+      "modelProbabilities": {
+        "broad_logit": 0.515244,
+        "boosted": 0.587577,
+        "momentum_logit": 0.510514
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "NVDA",
+      "pOutperform": 0.465866,
+      "direction": "underperform",
+      "directionProbability": 0.534134,
+      "expectedExcessReturn": 0.0435,
+      "modelProbabilities": {
+        "broad_logit": 0.562641,
+        "boosted": 0.322502,
+        "momentum_logit": 0.504413
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "XOM",
+      "pOutperform": 0.468162,
+      "direction": "underperform",
+      "directionProbability": 0.531838,
+      "expectedExcessReturn": 0.006021,
+      "modelProbabilities": {
+        "broad_logit": 0.472745,
+        "boosted": 0.444879,
+        "momentum_logit": 0.486886
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "CVX",
+      "pOutperform": 0.471522,
+      "direction": "underperform",
+      "directionProbability": 0.528478,
+      "expectedExcessReturn": 0.003572,
+      "modelProbabilities": {
+        "broad_logit": 0.464635,
+        "boosted": 0.471365,
+        "momentum_logit": 0.479391
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "MSFT",
+      "pOutperform": 0.473543,
+      "direction": "underperform",
+      "directionProbability": 0.526457,
+      "expectedExcessReturn": 0.010434,
+      "modelProbabilities": {
+        "broad_logit": 0.478131,
+        "boosted": 0.465213,
+        "momentum_logit": 0.476941
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "UNH",
+      "pOutperform": 0.474672,
+      "direction": "underperform",
+      "directionProbability": 0.525328,
+      "expectedExcessReturn": 0.003907,
+      "modelProbabilities": {
+        "broad_logit": 0.477529,
+        "boosted": 0.444762,
+        "momentum_logit": 0.502116
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "CRM",
+      "pOutperform": 0.475784,
+      "direction": "underperform",
+      "directionProbability": 0.524216,
+      "expectedExcessReturn": -0.001558,
+      "modelProbabilities": {
+        "broad_logit": 0.454336,
+        "boosted": 0.505625,
+        "momentum_logit": 0.469222
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "BAC",
+      "pOutperform": 0.476473,
+      "direction": "underperform",
+      "directionProbability": 0.523527,
+      "expectedExcessReturn": -0.00018,
+      "modelProbabilities": {
+        "broad_logit": 0.466,
+        "boosted": 0.47131,
+        "momentum_logit": 0.493485
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "GE",
+      "pOutperform": 0.52208,
+      "direction": "outperform",
+      "directionProbability": 0.52208,
+      "expectedExcessReturn": 0.017783,
+      "modelProbabilities": {
+        "broad_logit": 0.498294,
+        "boosted": 0.566314,
+        "momentum_logit": 0.503389
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "AAPL",
+      "pOutperform": 0.47821,
+      "direction": "underperform",
+      "directionProbability": 0.52179,
+      "expectedExcessReturn": -0.004653,
+      "modelProbabilities": {
+        "broad_logit": 0.444957,
+        "boosted": 0.518094,
+        "momentum_logit": 0.474572
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "GS",
+      "pOutperform": 0.479894,
+      "direction": "underperform",
+      "directionProbability": 0.520106,
+      "expectedExcessReturn": 0.008518,
+      "modelProbabilities": {
+        "broad_logit": 0.491363,
+        "boosted": 0.440251,
+        "momentum_logit": 0.507669
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "GOOGL",
+      "pOutperform": 0.516512,
+      "direction": "outperform",
+      "directionProbability": 0.516512,
+      "expectedExcessReturn": 0.023739,
+      "modelProbabilities": {
+        "broad_logit": 0.522698,
+        "boosted": 0.511084,
+        "momentum_logit": 0.515147
+      },
+      "modelVotesOutperform": 3,
+      "horizon": 20
+    },
+    {
+      "ticker": "ASML",
+      "pOutperform": 0.488617,
+      "direction": "underperform",
+      "directionProbability": 0.511383,
+      "expectedExcessReturn": 0.031275,
+      "modelProbabilities": {
+        "broad_logit": 0.551283,
+        "boosted": 0.380352,
+        "momentum_logit": 0.529387
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "QCOM",
+      "pOutperform": 0.489791,
+      "direction": "underperform",
+      "directionProbability": 0.510209,
+      "expectedExcessReturn": 0.034638,
+      "modelProbabilities": {
+        "broad_logit": 0.537765,
+        "boosted": 0.426381,
+        "momentum_logit": 0.501052
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "INTC",
+      "pOutperform": 0.509304,
+      "direction": "outperform",
+      "directionProbability": 0.509304,
+      "expectedExcessReturn": 0.058427,
+      "modelProbabilities": {
+        "broad_logit": 0.618345,
+        "boosted": 0.349934,
+        "momentum_logit": 0.55052
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "AMAT",
+      "pOutperform": 0.491941,
+      "direction": "underperform",
+      "directionProbability": 0.508059,
+      "expectedExcessReturn": 0.048107,
+      "modelProbabilities": {
+        "broad_logit": 0.589527,
+        "boosted": 0.345539,
+        "momentum_logit": 0.532693
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "NFLX",
+      "pOutperform": 0.492098,
+      "direction": "underperform",
+      "directionProbability": 0.507902,
+      "expectedExcessReturn": 0.014707,
+      "modelProbabilities": {
+        "broad_logit": 0.49878,
+        "boosted": 0.468746,
+        "momentum_logit": 0.508542
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "NOW",
+      "pOutperform": 0.493206,
+      "direction": "underperform",
+      "directionProbability": 0.506794,
+      "expectedExcessReturn": 0.014042,
+      "modelProbabilities": {
+        "broad_logit": 0.495352,
+        "boosted": 0.495394,
+        "momentum_logit": 0.488562
+      },
+      "modelVotesOutperform": 0,
+      "horizon": 20
+    },
+    {
+      "ticker": "AMZN",
+      "pOutperform": 0.495559,
+      "direction": "underperform",
+      "directionProbability": 0.504441,
+      "expectedExcessReturn": 0.011441,
+      "modelProbabilities": {
+        "broad_logit": 0.492249,
+        "boosted": 0.486278,
+        "momentum_logit": 0.508774
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "CAT",
+      "pOutperform": 0.50366,
+      "direction": "outperform",
+      "directionProbability": 0.50366,
+      "expectedExcessReturn": 0.030519,
+      "modelProbabilities": {
+        "broad_logit": 0.548727,
+        "boosted": 0.427655,
+        "momentum_logit": 0.531079
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    },
+    {
+      "ticker": "TSLA",
+      "pOutperform": 0.496976,
+      "direction": "underperform",
+      "directionProbability": 0.503024,
+      "expectedExcessReturn": 0.028339,
+      "modelProbabilities": {
+        "broad_logit": 0.514457,
+        "boosted": 0.487067,
+        "momentum_logit": 0.487558
+      },
+      "modelVotesOutperform": 1,
+      "horizon": 20
+    },
+    {
+      "ticker": "TSM",
+      "pOutperform": 0.499725,
+      "direction": "underperform",
+      "directionProbability": 0.500275,
+      "expectedExcessReturn": 0.033192,
+      "modelProbabilities": {
+        "broad_logit": 0.550976,
+        "boosted": 0.4212,
+        "momentum_logit": 0.522805
+      },
+      "modelVotesOutperform": 2,
+      "horizon": 20
+    }
+  ]
+}
