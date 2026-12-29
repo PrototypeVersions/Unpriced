@@ -1,33 +1,33 @@
 {
   "status": "live",
-  "asOf": "2026-12-28T22:57:43.700962-05:00",
-  "sessionDate": "2026-12-28",
+  "asOf": "2026-12-29T18:53:51.168728-05:00",
+  "sessionDate": "2026-12-29",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "BAC",
       "to": "COST",
-      "lag1Correlation": 0.2279
+      "lag1Correlation": 0.2344
     },
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2244
+      "lag1Correlation": 0.2229
+    },
+    {
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.2207
     },
     {
       "from": "QCOM",
       "to": "UNH",
-      "lag1Correlation": 0.2173
-    },
-    {
-      "from": "JPM",
-      "to": "COST",
-      "lag1Correlation": 0.2169
+      "lag1Correlation": 0.217
     },
     {
       "from": "XOM",
       "to": "JPM",
-      "lag1Correlation": 0.2144
+      "lag1Correlation": 0.2145
     },
     {
       "from": "CAT",
@@ -35,34 +35,44 @@
       "lag1Correlation": 0.2144
     },
     {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.2143
+      "from": "JPM",
+      "to": "COST",
+      "lag1Correlation": 0.2127
     },
     {
       "from": "MSFT",
       "to": "AMZN",
-      "lag1Correlation": 0.2118
+      "lag1Correlation": 0.2117
     },
     {
       "from": "GOOGL",
       "to": "PLTR",
-      "lag1Correlation": 0.2047
-    },
-    {
-      "from": "ORCL",
-      "to": "IBM",
-      "lag1Correlation": 0.2015
+      "lag1Correlation": 0.2049
     },
     {
       "from": "PANW",
       "to": "XOM",
-      "lag1Correlation": 0.1962
+      "lag1Correlation": 0.2016
+    },
+    {
+      "from": "ORCL",
+      "to": "IBM",
+      "lag1Correlation": 0.1998
     },
     {
       "from": "ASML",
       "to": "UNH",
-      "lag1Correlation": 0.1857
+      "lag1Correlation": 0.1963
+    },
+    {
+      "from": "BAC",
+      "to": "WMT",
+      "lag1Correlation": 0.1854
+    },
+    {
+      "from": "UNH",
+      "to": "CVX",
+      "lag1Correlation": 0.1811
     }
   ],
   "gaps": [],
