@@ -1,11 +1,11 @@
 {
   "status": "live",
   "phase": "live-forward-experiment",
-  "lastSuccessfulCycle": "2026-12-24T18:12:07.695419-05:00",
-  "lastAttemptedCycle": "2026-12-24T18:11:59.158682-05:00",
+  "lastSuccessfulCycle": "2026-12-28T22:57:42.191649-05:00",
+  "lastAttemptedCycle": "2026-12-28T22:57:29.912987-05:00",
   "lastError": null,
   "dataProvider": "yfinance-research-prototype",
-  "officialForecastCount": 2280,
-  "resolvedForecastCount": 2160,
+  "officialForecastCount": 2400,
+  "resolvedForecastCount": 2200,
   "liveSince": "2026-11-02T20:11:56.438996-05:00"
 }

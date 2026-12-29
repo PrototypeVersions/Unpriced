@@ -1,18 +1,18 @@
 {
   "status": "live",
-  "asOf": "2026-12-24T18:12:08.573200-05:00",
-  "sessionDate": "2026-12-24",
+  "asOf": "2026-12-28T22:57:43.700962-05:00",
+  "sessionDate": "2026-12-28",
   "method": "empirical-lead-lag-v1",
   "edges": [
     {
       "from": "BAC",
       "to": "COST",
-      "lag1Correlation": 0.2281
+      "lag1Correlation": 0.2279
     },
     {
       "from": "UNH",
       "to": "V",
-      "lag1Correlation": 0.2253
+      "lag1Correlation": 0.2244
     },
     {
       "from": "QCOM",
@@ -20,19 +20,24 @@
       "lag1Correlation": 0.2173
     },
     {
-      "from": "CRM",
-      "to": "CVX",
-      "lag1Correlation": 0.2171
-    },
-    {
       "from": "JPM",
       "to": "COST",
-      "lag1Correlation": 0.215
+      "lag1Correlation": 0.2169
     },
     {
       "from": "XOM",
       "to": "JPM",
-      "lag1Correlation": 0.2133
+      "lag1Correlation": 0.2144
+    },
+    {
+      "from": "CAT",
+      "to": "UNH",
+      "lag1Correlation": 0.2144
+    },
+    {
+      "from": "CRM",
+      "to": "CVX",
+      "lag1Correlation": 0.2143
     },
     {
       "from": "MSFT",
@@ -40,29 +45,24 @@
       "lag1Correlation": 0.2118
     },
     {
-      "from": "CAT",
-      "to": "UNH",
-      "lag1Correlation": 0.2112
+      "from": "GOOGL",
+      "to": "PLTR",
+      "lag1Correlation": 0.2047
     },
     {
       "from": "ORCL",
       "to": "IBM",
-      "lag1Correlation": 0.206
-    },
-    {
-      "from": "GOOGL",
-      "to": "PLTR",
-      "lag1Correlation": 0.2055
+      "lag1Correlation": 0.2015
     },
     {
       "from": "PANW",
       "to": "XOM",
-      "lag1Correlation": 0.1969
+      "lag1Correlation": 0.1962
     },
     {
       "from": "ASML",
       "to": "UNH",
-      "lag1Correlation": 0.1861
+      "lag1Correlation": 0.1857
     }
   ],
   "gaps": [],
