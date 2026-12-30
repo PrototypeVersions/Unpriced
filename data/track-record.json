@@ -47040,13 +47040,853 @@
       "resolvedAt": "2026-12-29",
       "brier": 0.25008101,
       "logLoss": 0.69330919
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "AMZN",
+      "horizon": 1,
+      "pOutperform": 0.529406,
+      "expectedExcessReturn": 0.00055,
+      "modelProbabilities": {
+        "broad_logit": 0.526356,
+        "boosted": 0.561208,
+        "momentum_logit": 0.500438
+      },
+      "outcome": 1,
+      "assetReturn": -0.00784698,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00119866,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.22145871,
+      "logLoss": 0.63599966
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "JNJ",
+      "horizon": 1,
+      "pOutperform": 0.521829,
+      "expectedExcessReturn": 0.000304,
+      "modelProbabilities": {
+        "broad_logit": 0.527711,
+        "boosted": 0.535792,
+        "momentum_logit": 0.501325
+      },
+      "outcome": 1,
+      "assetReturn": -0.00719783,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00184781,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.22864751,
+      "logLoss": 0.65041533
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "AAPL",
+      "horizon": 1,
+      "pOutperform": 0.517373,
+      "expectedExcessReturn": 0.000467,
+      "modelProbabilities": {
+        "broad_logit": 0.530614,
+        "boosted": 0.516196,
+        "momentum_logit": 0.504286
+      },
+      "outcome": 0,
+      "assetReturn": -0.00995918,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00091354,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26767482,
+      "logLoss": 0.72851118
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "TSLA",
+      "horizon": 1,
+      "pOutperform": 0.517297,
+      "expectedExcessReturn": 0.001008,
+      "modelProbabilities": {
+        "broad_logit": 0.529301,
+        "boosted": 0.511947,
+        "momentum_logit": 0.509779
+      },
+      "outcome": 1,
+      "assetReturn": 0.00858843,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.01763407,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23300219,
+      "logLoss": 0.6591381
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "UBER",
+      "horizon": 1,
+      "pOutperform": 0.515876,
+      "expectedExcessReturn": 0.000797,
+      "modelProbabilities": {
+        "broad_logit": 0.526685,
+        "boosted": 0.513379,
+        "momentum_logit": 0.506751
+      },
+      "outcome": 0,
+      "assetReturn": -0.01002379,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00097815,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26612805,
+      "logLoss": 0.72541421
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "LLY",
+      "horizon": 1,
+      "pOutperform": 0.514778,
+      "expectedExcessReturn": 0.000221,
+      "modelProbabilities": {
+        "broad_logit": 0.532531,
+        "boosted": 0.505619,
+        "momentum_logit": 0.504922
+      },
+      "outcome": 1,
+      "assetReturn": -0.00824948,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00079616,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23544039,
+      "logLoss": 0.66401954
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "WMT",
+      "horizon": 1,
+      "pOutperform": 0.513912,
+      "expectedExcessReturn": 0.000123,
+      "modelProbabilities": {
+        "broad_logit": 0.535106,
+        "boosted": 0.499133,
+        "momentum_logit": 0.506046
+      },
+      "outcome": 0,
+      "assetReturn": -0.01051278,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00146714,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26410554,
+      "logLoss": 0.7213656
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "IBM",
+      "horizon": 1,
+      "pOutperform": 0.513566,
+      "expectedExcessReturn": 0.001237,
+      "modelProbabilities": {
+        "broad_logit": 0.529103,
+        "boosted": 0.505862,
+        "momentum_logit": 0.504625
+      },
+      "outcome": 1,
+      "assetReturn": 0.00379595,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.01284159,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23661804,
+      "logLoss": 0.66637673
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "GE",
+      "horizon": 1,
+      "pOutperform": 0.513224,
+      "expectedExcessReturn": 0.000885,
+      "modelProbabilities": {
+        "broad_logit": 0.524205,
+        "boosted": 0.512259,
+        "momentum_logit": 0.502361
+      },
+      "outcome": 1,
+      "assetReturn": -0.00857621,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00046943,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23695087,
+      "logLoss": 0.66704288
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "CAT",
+      "horizon": 1,
+      "pOutperform": 0.48697,
+      "expectedExcessReturn": 0.00077,
+      "modelProbabilities": {
+        "broad_logit": 0.50751,
+        "boosted": 0.461714,
+        "momentum_logit": 0.490435
+      },
+      "outcome": 0,
+      "assetReturn": -0.01691782,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00787218,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23713978,
+      "logLoss": 0.66742096
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "CRWD",
+      "horizon": 1,
+      "pOutperform": 0.487244,
+      "expectedExcessReturn": 0.001428,
+      "modelProbabilities": {
+        "broad_logit": 0.505601,
+        "boosted": 0.46343,
+        "momentum_logit": 0.491601
+      },
+      "outcome": 1,
+      "assetReturn": 0.03408962,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.04313526,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26291872,
+      "logLoss": 0.71899025
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "BAC",
+      "horizon": 1,
+      "pOutperform": 0.512054,
+      "expectedExcessReturn": 0.000351,
+      "modelProbabilities": {
+        "broad_logit": 0.523169,
+        "boosted": 0.513771,
+        "momentum_logit": 0.498326
+      },
+      "outcome": 0,
+      "assetReturn": -0.01038351,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00133787,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.2621993,
+      "logLoss": 0.71755053
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "INTC",
+      "horizon": 1,
+      "pOutperform": 0.488237,
+      "expectedExcessReturn": 0.001446,
+      "modelProbabilities": {
+        "broad_logit": 0.499937,
+        "boosted": 0.471929,
+        "momentum_logit": 0.492159
+      },
+      "outcome": 0,
+      "assetReturn": -0.01617392,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00712828,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23837537,
+      "logLoss": 0.66989365
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "COST",
+      "horizon": 1,
+      "pOutperform": 0.51107,
+      "expectedExcessReturn": 0.000253,
+      "modelProbabilities": {
+        "broad_logit": 0.532875,
+        "boosted": 0.494133,
+        "momentum_logit": 0.504735
+      },
+      "outcome": 1,
+      "assetReturn": -0.00283868,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00620696,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.23905254,
+      "logLoss": 0.67124871
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "JPM",
+      "horizon": 1,
+      "pOutperform": 0.510899,
+      "expectedExcessReturn": 0.0004,
+      "modelProbabilities": {
+        "broad_logit": 0.522866,
+        "boosted": 0.510218,
+        "momentum_logit": 0.498684
+      },
+      "outcome": 0,
+      "assetReturn": -0.00954401,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00049837,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26101779,
+      "logLoss": 0.71518627
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "UNH",
+      "horizon": 1,
+      "pOutperform": 0.510704,
+      "expectedExcessReturn": 0.000433,
+      "modelProbabilities": {
+        "broad_logit": 0.521556,
+        "boosted": 0.511949,
+        "momentum_logit": 0.497739
+      },
+      "outcome": 0,
+      "assetReturn": -0.01229336,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00324772,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26081858,
+      "logLoss": 0.71478766
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "GS",
+      "horizon": 1,
+      "pOutperform": 0.510038,
+      "expectedExcessReturn": 0.000755,
+      "modelProbabilities": {
+        "broad_logit": 0.525844,
+        "boosted": 0.500967,
+        "momentum_logit": 0.502193
+      },
+      "outcome": 0,
+      "assetReturn": -0.01278241,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00373677,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.26013876,
+      "logLoss": 0.71342744
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "AMD",
+      "horizon": 1,
+      "pOutperform": 0.49049,
+      "expectedExcessReturn": 0.002218,
+      "modelProbabilities": {
+        "broad_logit": 0.509413,
+        "boosted": 0.460059,
+        "momentum_logit": 0.500948
+      },
+      "outcome": 1,
+      "assetReturn": -0.00817701,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00086863,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25960044,
+      "logLoss": 0.71235039
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "V",
+      "horizon": 1,
+      "pOutperform": 0.508547,
+      "expectedExcessReturn": 0.000447,
+      "modelProbabilities": {
+        "broad_logit": 0.529183,
+        "boosted": 0.49309,
+        "momentum_logit": 0.50197
+      },
+      "outcome": 1,
+      "assetReturn": -0.00845852,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00058712,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24152605,
+      "logLoss": 0.67619764
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "ORCL",
+      "horizon": 1,
+      "pOutperform": 0.508472,
+      "expectedExcessReturn": 0.001832,
+      "modelProbabilities": {
+        "broad_logit": 0.517167,
+        "boosted": 0.503596,
+        "momentum_logit": 0.504043
+      },
+      "outcome": 0,
+      "assetReturn": -0.01596394,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.0069183,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25854377,
+      "logLoss": 0.71023637
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "MA",
+      "horizon": 1,
+      "pOutperform": 0.508325,
+      "expectedExcessReturn": 0.00048,
+      "modelProbabilities": {
+        "broad_logit": 0.528774,
+        "boosted": 0.49309,
+        "momentum_logit": 0.501725
+      },
+      "outcome": 0,
+      "assetReturn": -0.00974849,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00070285,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25839431,
+      "logLoss": 0.70993735
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "NVDA",
+      "horizon": 1,
+      "pOutperform": 0.492321,
+      "expectedExcessReturn": 0.001062,
+      "modelProbabilities": {
+        "broad_logit": 0.502448,
+        "boosted": 0.480397,
+        "momentum_logit": 0.493496
+      },
+      "outcome": 0,
+      "assetReturn": -0.02455215,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.01550651,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24237997,
+      "logLoss": 0.67790592
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "NOW",
+      "horizon": 1,
+      "pOutperform": 0.492701,
+      "expectedExcessReturn": 0.000415,
+      "modelProbabilities": {
+        "broad_logit": 0.505333,
+        "boosted": 0.483069,
+        "momentum_logit": 0.488847
+      },
+      "outcome": 1,
+      "assetReturn": 0.00959497,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.01864061,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25735228,
+      "logLoss": 0.70785278
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "HD",
+      "horizon": 1,
+      "pOutperform": 0.492746,
+      "expectedExcessReturn": 0.000439,
+      "modelProbabilities": {
+        "broad_logit": 0.538003,
+        "boosted": 0.427702,
+        "momentum_logit": 0.509912
+      },
+      "outcome": 0,
+      "assetReturn": -0.01776848,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00872284,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24279862,
+      "logLoss": 0.67874341
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "GOOGL",
+      "horizon": 1,
+      "pOutperform": 0.494466,
+      "expectedExcessReturn": 0.000855,
+      "modelProbabilities": {
+        "broad_logit": 0.521172,
+        "boosted": 0.459487,
+        "momentum_logit": 0.501145
+      },
+      "outcome": 0,
+      "assetReturn": -0.01225705,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00321141,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24449663,
+      "logLoss": 0.68213998
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "MU",
+      "horizon": 1,
+      "pOutperform": 0.504622,
+      "expectedExcessReturn": 0.002701,
+      "modelProbabilities": {
+        "broad_logit": 0.518247,
+        "boosted": 0.48293,
+        "momentum_logit": 0.511931
+      },
+      "outcome": 0,
+      "assetReturn": -0.01983576,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.01079012,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25464336,
+      "logLoss": 0.70243417
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "XOM",
+      "horizon": 1,
+      "pOutperform": 0.504591,
+      "expectedExcessReturn": 0.000398,
+      "modelProbabilities": {
+        "broad_logit": 0.51665,
+        "boosted": 0.50259,
+        "momentum_logit": 0.493616
+      },
+      "outcome": 1,
+      "assetReturn": -0.00632522,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00272042,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24543008,
+      "logLoss": 0.68400708
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "CRM",
+      "horizon": 1,
+      "pOutperform": 0.504499,
+      "expectedExcessReturn": 0.000215,
+      "modelProbabilities": {
+        "broad_logit": 0.51807,
+        "boosted": 0.496538,
+        "momentum_logit": 0.497938
+      },
+      "outcome": 0,
+      "assetReturn": -0.02137051,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.01232487,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25451924,
+      "logLoss": 0.70218591
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "CVX",
+      "horizon": 1,
+      "pOutperform": 0.504466,
+      "expectedExcessReturn": 0.000362,
+      "modelProbabilities": {
+        "broad_logit": 0.516453,
+        "boosted": 0.50259,
+        "momentum_logit": 0.493444
+      },
+      "outcome": 0,
+      "assetReturn": -0.00934323,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00029759,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25448595,
+      "logLoss": 0.70211931
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "MSFT",
+      "horizon": 1,
+      "pOutperform": 0.503793,
+      "expectedExcessReturn": 0.000597,
+      "modelProbabilities": {
+        "broad_logit": 0.51939,
+        "boosted": 0.491567,
+        "momentum_logit": 0.499374
+      },
+      "outcome": 1,
+      "assetReturn": 0.00071457,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00976021,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24622139,
+      "logLoss": 0.68558981
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "QCOM",
+      "horizon": 1,
+      "pOutperform": 0.50334,
+      "expectedExcessReturn": 0.001046,
+      "modelProbabilities": {
+        "broad_logit": 0.520236,
+        "boosted": 0.4851,
+        "momentum_logit": 0.50362
+      },
+      "outcome": 0,
+      "assetReturn": -0.01655627,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00751063,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25335116,
+      "logLoss": 0.69984959
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "AVGO",
+      "horizon": 1,
+      "pOutperform": 0.502326,
+      "expectedExcessReturn": 0.001704,
+      "modelProbabilities": {
+        "broad_logit": 0.514875,
+        "boosted": 0.492905,
+        "momentum_logit": 0.498347
+      },
+      "outcome": 0,
+      "assetReturn": -0.01077946,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00173382,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25233141,
+      "logLoss": 0.69781003
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "PANW",
+      "horizon": 1,
+      "pOutperform": 0.502289,
+      "expectedExcessReturn": 0.001663,
+      "modelProbabilities": {
+        "broad_logit": 0.515023,
+        "boosted": 0.495251,
+        "momentum_logit": 0.495696
+      },
+      "outcome": 1,
+      "assetReturn": 0.02995803,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.03900367,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.24771624,
+      "logLoss": 0.68857963
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "PLTR",
+      "horizon": 1,
+      "pOutperform": 0.502213,
+      "expectedExcessReturn": 0.001468,
+      "modelProbabilities": {
+        "broad_logit": 0.517528,
+        "boosted": 0.492343,
+        "momentum_logit": 0.49571
+      },
+      "outcome": 1,
+      "assetReturn": 0.02105212,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.03009776,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.2477919,
+      "logLoss": 0.68873095
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "AMAT",
+      "horizon": 1,
+      "pOutperform": 0.501824,
+      "expectedExcessReturn": 0.001648,
+      "modelProbabilities": {
+        "broad_logit": 0.51324,
+        "boosted": 0.488028,
+        "momentum_logit": 0.503505
+      },
+      "outcome": 0,
+      "assetReturn": -0.02318482,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.01413918,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25182733,
+      "logLoss": 0.69680185
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "ASML",
+      "horizon": 1,
+      "pOutperform": 0.498358,
+      "expectedExcessReturn": 0.001205,
+      "modelProbabilities": {
+        "broad_logit": 0.511834,
+        "boosted": 0.485557,
+        "momentum_logit": 0.49681
+      },
+      "outcome": 1,
+      "assetReturn": -0.00553341,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00351223,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.2516447,
+      "logLoss": 0.69643658
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "TSM",
+      "horizon": 1,
+      "pOutperform": 0.498396,
+      "expectedExcessReturn": 0.001298,
+      "modelProbabilities": {
+        "broad_logit": 0.519223,
+        "boosted": 0.47115,
+        "momentum_logit": 0.50357
+      },
+      "outcome": 1,
+      "assetReturn": -0.00353189,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.00551375,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25160657,
+      "logLoss": 0.69636034
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "NFLX",
+      "horizon": 1,
+      "pOutperform": 0.501337,
+      "expectedExcessReturn": 0.000897,
+      "modelProbabilities": {
+        "broad_logit": 0.519166,
+        "boosted": 0.483947,
+        "momentum_logit": 0.49975
+      },
+      "outcome": 0,
+      "assetReturn": -0.0118991,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.00285346,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25133879,
+      "logLoss": 0.69582476
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "ANET",
+      "horizon": 1,
+      "pOutperform": 0.499088,
+      "expectedExcessReturn": 0.001629,
+      "modelProbabilities": {
+        "broad_logit": 0.513407,
+        "boosted": 0.488211,
+        "momentum_logit": 0.49468
+      },
+      "outcome": 1,
+      "assetReturn": 0.00223446,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": 0.0112801,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.25091283,
+      "logLoss": 0.69497285
+    },
+    {
+      "snapshotId": "2026-12-29-close-v1",
+      "publishedAt": "2026-12-29T18:53:50.360898-05:00",
+      "sessionDate": "2026-12-29",
+      "ticker": "META",
+      "horizon": 1,
+      "pOutperform": 0.500705,
+      "expectedExcessReturn": 0.001102,
+      "modelProbabilities": {
+        "broad_logit": 0.517311,
+        "boosted": 0.487074,
+        "momentum_logit": 0.496621
+      },
+      "outcome": 0,
+      "assetReturn": -0.02337724,
+      "spyReturn": -0.00904564,
+      "realizedExcessReturn": -0.0143316,
+      "resolvedAt": "2026-12-30",
+      "brier": 0.2507055,
+      "logLoss": 0.69455818
     }
   ],
   "metrics": {
-    "resolvedCount": 2240,
-    "brier": 0.24915132,
-    "logLoss": 0.69143296,
-    "rankIC": 0.032302,
+    "resolvedCount": 2280,
+    "brier": 0.24915801,
+    "logLoss": 0.6914466,
+    "rankIC": 0.031722,
     "calibration": [
       {
         "low": 0.3,
@@ -47058,16 +47898,16 @@
       {
         "low": 0.4,
         "high": 0.5,
-        "n": 884,
-        "meanForecast": 0.4774,
-        "observedFrequency": 0.4864
+        "n": 895,
+        "meanForecast": 0.4776,
+        "observedFrequency": 0.4872
       },
       {
         "low": 0.5,
         "high": 0.6,
-        "n": 1314,
-        "meanForecast": 0.5294,
-        "observedFrequency": 0.5244
+        "n": 1343,
+        "meanForecast": 0.5289,
+        "observedFrequency": 0.522
       },
       {
         "low": 0.6,
@@ -47080,16 +47920,16 @@
   },
   "modelMetrics": {
     "broad_logit": {
-      "resolvedCount": 2240,
-      "brier": 0.24874855
+      "resolvedCount": 2280,
+      "brier": 0.24881134
     },
     "boosted": {
-      "resolvedCount": 2240,
-      "brier": 0.25682726
+      "resolvedCount": 2280,
+      "brier": 0.25664219
     },
     "momentum_logit": {
-      "resolvedCount": 2240,
-      "brier": 0.24844723
+      "resolvedCount": 2280,
+      "brier": 0.24848423
     }
   },
   "portfolio": {
@@ -47098,5 +47938,5 @@
     "excessReturn": 0.0,
     "tradeCount": 0
   },
-  "updatedAt": "2026-12-29T18:53:48.692951-05:00"
+  "updatedAt": "2026-12-30T18:56:25.317367-05:00"
 }
