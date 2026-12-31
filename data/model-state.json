@@ -7,31 +7,31 @@
     "momentum_logit": "Logistic regression over relative momentum features only"
   },
   "weights": {
-    "broad_logit": 0.34354195,
-    "boosted": 0.3272955,
-    "momentum_logit": 0.32916255
+    "broad_logit": 0.33877469,
+    "boosted": 0.3319722,
+    "momentum_logit": 0.32925311
   },
   "weightSource": "adaptive-live-brier",
-  "liveResolvedPredictionCountUsedForWeights": 2280,
-  "lastTrainedAt": "2026-12-30T18:56:27.048819-05:00",
+  "liveResolvedPredictionCountUsedForWeights": 2320,
+  "lastTrainedAt": "2026-12-31T18:51:36.828482-05:00",
   "trainingWindow": [
     {
       "horizon": 1,
-      "rows": 30040,
+      "rows": 30080,
       "start": "2024-01-02",
-      "end": "2026-12-29"
+      "end": "2026-12-30"
     },
     {
       "horizon": 5,
-      "rows": 29880,
+      "rows": 29920,
       "start": "2024-01-02",
-      "end": "2026-12-22"
+      "end": "2026-12-23"
     },
     {
       "horizon": 20,
-      "rows": 29280,
+      "rows": 29320,
       "start": "2024-01-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     }
   ],
   "note": "Parameters retrain automatically; architecture does not self-modify."
